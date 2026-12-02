@@ -1,7 +1,8 @@
 {{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
 {{- $pages := where site.Pages "Kind" "in" (slice "home" "page" "section" "taxonomy" "term") }}
 {{- $pages = where $pages "Params.private" "ne" true }}
-{{- $pages = where $pages "Section" "not in" (slice "tags") }}
+{{- $pages = where $pages "Section" "not in" (slice "tags" "categories") }}
+{{- $pages = where $pages "Kind" "ne" "taxonomy" }}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {{- range sort $pages "Permalink" }}
   <url>

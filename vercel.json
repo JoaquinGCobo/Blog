@@ -49,6 +49,56 @@
       "source": "/03-la-malinche/",
       "destination": "/podcast/03-la-malinche/",
       "permanent": true
+    },
+    {
+      "source": "/antiguo-egipto/",
+      "destination": "/posts/antiguo-egipto/",
+      "permanent": true
+    },
+    {
+      "source": "/los-adjetivos-en-latin/",
+      "destination": "/posts/los-adjetivos-en-latin/",
+      "permanent": true
+    },
+    {
+      "source": "/la-caida-del-imperio-romano/",
+      "destination": "/posts/la-caida-del-imperio-romano/",
+      "permanent": true
+    },
+    {
+      "source": "/la-nueva-teoria-del-meteorito-y-demas-tonterias/",
+      "destination": "/posts/la-nueva-teoria-del-meteorito-y-demas-tonterias/",
+      "permanent": true
+    },
+    {
+      "source": "/que-hacer-para-que-no-me-copien-los-contenidos-de-mi-pagina-web/",
+      "destination": "/posts/que-hacer-para-que-no-me-copien-los-contenidos-de-mi-pagina-web/",
+      "permanent": true
+    },
+    {
+      "source": "/01-maneton/",
+      "destination": "/podcast/01-maneton/",
+      "permanent": true
+    },
+    {
+      "source": "/02-gestores-de-informacion/",
+      "destination": "/podcast/02-gestores-de-informacion/",
+      "permanent": true
+    },
+    {
+      "source": "/curso-basico-latin/",
+      "destination": "/series/curso-de-lat%C3%ADn/",
+      "permanent": true
+    },
+    {
+      "source": "/tags/curso-de-latin/",
+      "destination": "/series/curso-de-lat%C3%ADn/",
+      "permanent": true
+    },
+    {
+      "source": "/author/:path*",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
