@@ -1,7 +1,7 @@
 ---
-title: "Descubre los Secretos del Antiguo Egipto"
-meta_title: "Guía Completa del Antiguo Egipto - Historia, Cultura y Misterios de la Civilización del Nilo"
-description: "Explora la fascinante civilización del Antiguo Egipto: desde las pirámides hasta los faraones, descubre su historia, religión, arte y legado que perdura hasta hoy."
+title: "Antiguo Egipto: resumen de su historia, imperios y cultura"
+meta_title: "Antiguo Egipto: resumen de su historia e imperios"
+description: "Resumen del Antiguo Egipto explicado por un egiptólogo: Imperio Antiguo, Medio y Nuevo, faraones, religión y vida cotidiana a orillas del Nilo."
 date: 2023-02-24T09:00:00Z
 image: "/images/posts/introduction-egypt.jpg"
 categories: ["Civilizaciones", "Antiguo Egipto"]
@@ -13,7 +13,7 @@ toc: true
 
 El Antiguo Egipto es una civilización que ha dejado una huella profunda en la historia. Su **historia** está llena de maravillas y misterios. Desde las pirámides hasta las momias, cada detalle muestra su ingenio y creencias.
 
-Explorar el **Antiguo Egipto** es un viaje lleno de descubrimientos. Es una oportunidad de conocer la rica **cultura del Nilo**.
+Explorar el **Antiguo Egipto** es un viaje lleno de descubrimientos. En este resumen repasamos sus grandes etapas (los **imperios egipcios** Antiguo, Medio y Nuevo), su sociedad, su religión y su legado.
 
 ## Conclusiones clave
 
@@ -45,6 +45,32 @@ El siguiente cuadro muestra una comparación de aspectos geográficos y su impac
 | Ubicación | Norte del país | Sur del país | Región deltaica |
 | Importancia | Capital política | Centro religioso | Desarrollo agrícola |
 | Ambiente Natural | Extensas tierras fértiles | Terrenos montañosos y valles | Zonas de Matorral |
+
+## Los imperios egipcios: Antiguo, Medio y Nuevo
+
+La historia del Antiguo Egipto suele dividirse en tres grandes etapas de esplendor, los **imperios egipcios**, separadas por épocas de fragmentación conocidas como _periodos intermedios_. Las fechas son aproximadas y varían ligeramente según la cronología que se siga.
+
+### Imperio Antiguo (c. 2686-2181 a.C.)
+
+Abarca las dinastías III a VI, con capital en **Menfis**. Es la época de las pirámides: la pirámide escalonada de Djoser, obra de Imhotep, y las grandes pirámides de Giza de Keops, Kefrén y Micerino. El faraón concentraba un poder casi absoluto y se presentaba como un dios en la tierra. El debilitamiento del poder central y el auge de los gobernadores provinciales (nomarcas) dieron paso al **Primer Periodo Intermedio**.
+
+### Imperio Medio (c. 2055-1650 a.C.)
+
+Comienza cuando Mentuhotep II, príncipe tebano de la dinastía XI, reunifica el país, y continúa con la dinastía XII. Es considerado la época clásica de la lengua y la literatura egipcias, con obras como la _Historia de Sinuhé_. Los faraones impulsaron grandes obras de regadío en El Fayum y extendieron su control sobre Nubia. Tras él llegó el **Segundo Periodo Intermedio**, cuando los hicsos, de origen asiático, dominaron el norte de Egipto.
+
+### Imperio Nuevo (c. 1550-1069 a.C.)
+
+Tras la expulsión de los hicsos por Ahmosis, Egipto vive su etapa de mayor poder internacional con las dinastías XVIII a XX. Es la época de Hatshepsut, Tutmosis III, Akhenatón, Tutankamón y Ramsés II, de los templos de Karnak y Luxor y de las tumbas del **Valle de los Reyes**. Egipto se convierte en una potencia que rivaliza con hititas y mitanios.
+
+### Después de los imperios
+
+Al Imperio Nuevo le siguieron el **Tercer Periodo Intermedio**, la **Época Baja** (con dominaciones extranjeras como la persa) y, tras la conquista de Alejandro Magno en el 332 a.C., el **Egipto ptolemaico**, que terminó con la muerte de Cleopatra VII y la incorporación de Egipto a Roma en el 30 a.C.
+
+| Periodo | Fechas aproximadas | Dinastías | Lo más destacado |
+|---------|-------------------|-----------|------------------|
+| Imperio Antiguo | c. 2686-2181 a.C. | III-VI | Pirámides de Giza, capital en Menfis |
+| Imperio Medio | c. 2055-1650 a.C. | XI-XII | Reunificación, literatura clásica, El Fayum |
+| Imperio Nuevo | c. 1550-1069 a.C. | XVIII-XX | Máxima expansión, Valle de los Reyes, Ramsés II |
 
 ## La Sociedad Egipcia
 
