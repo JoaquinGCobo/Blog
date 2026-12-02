@@ -1,0 +1,28 @@
+{{/* Navegación de serie: enlaza todos los artículos de la misma serie (p. ej., Curso de Latín). */}}
+{{ with .Params.series }}
+  {{ $current := $ }}
+  {{ range . }}
+    {{ $name := . }}
+    {{ with index site.Taxonomies.series (lower $name) }}
+      {{ $pages := .Pages.ByDate }}
+      {{ if gt (len $pages) 1 }}
+        <nav class="series-nav" aria-label="Serie {{ $name }}">
+          <p class="series-nav__title">
+            Serie: <a href="{{ (printf "/series/%s/" (urlize $name)) | relURL }}">{{ $name }}</a>
+          </p>
+          <ol class="series-nav__list">
+            {{ range $pages }}
+              <li>
+                {{ if eq .Permalink $current.Permalink }}
+                  <span aria-current="page">{{ .Title }}</span>
+                {{ else }}
+                  <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                {{ end }}
+              </li>
+            {{ end }}
+          </ol>
+        </nav>
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}

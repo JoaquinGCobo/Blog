@@ -12,7 +12,12 @@
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $description }}">
 <meta name="author" content="{{ $author }}">
-{{ with .Params.robots }}<meta name="robots" content="{{ . }}">{{ end }}
+{{/* Etiquetas, categorías y listados de taxonomías: noindex (contenido fino). Las series se indexan. */}}
+{{ $robots := .Params.robots }}
+{{ if and (not $robots) (in (slice "taxonomy" "term") .Kind) (not (and (eq .Kind "term") (eq .Data.Plural "series"))) }}
+  {{ $robots = "noindex, follow" }}
+{{ end }}
+{{ with $robots }}<meta name="robots" content="{{ . }}">{{ end }}
 <link rel="canonical" href="{{ $canonical }}">
 <link rel="icon" href="{{ "favicon.ico" | relURL }}" sizes="any">
 <link rel="icon" href="{{ "images/favicon.svg" | relURL }}" type="image/svg+xml">
@@ -40,7 +45,7 @@
 <meta name="twitter:title" content="{{ $title }}">
 <meta name="twitter:description" content="{{ $description }}">
 <meta name="twitter:image" content="{{ $ogImage }}">
-{{ with .Params.robots }}<meta name="googlebot" content="{{ . }}">{{ end }}
+{{ with $robots }}<meta name="googlebot" content="{{ . }}">{{ end }}
 {{ with site.Params.twitterHandle }}<meta name="twitter:site" content="{{ . }}">{{ end }}
 
 {{ if .IsPage }}

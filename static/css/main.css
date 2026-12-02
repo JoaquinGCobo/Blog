@@ -753,3 +753,24 @@ h4 {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Navegación de serie (Curso de Latín, etc.) */
+.series-nav {
+  margin: 2.5rem 0 1.5rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+}
+.series-nav__title {
+  margin: 0 0 0.75rem;
+  font-family: var(--title-font);
+  font-size: 1.15rem;
+}
+.series-nav__title a { color: var(--accent); }
+.series-nav__list { margin: 0; padding-left: 1.25rem; }
+.series-nav__list li { margin: 0.35rem 0; }
+.series-nav__list a { color: var(--text); }
+.series-nav__list a:hover { color: var(--accent); }
+.series-nav__list [aria-current="page"] { color: var(--muted); font-weight: 600; }

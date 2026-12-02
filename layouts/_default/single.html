@@ -39,6 +39,8 @@
         {{ .Content }}
       </div>
 
+      {{ partial "series-nav.html" . }}
+
       <footer class="article-footer">
         {{ with .Params.tags }}
           <div class="tag-list">
